@@ -1,4 +1,4 @@
-# **Bienvenida a la Wiki de Gestión de Identidades y Accesos (IAM)**
+# **Bienvenido(a) a la Wiki de Gestión de Identidades y Accesos (IAM)**
 
 ¡Bienvenido(a)! Este espacio está diseñado para documentar todo lo relacionado con la implementación, mejores prácticas y resolución de problemas de las herramientas de gestión de identidades, accesos y cuentas privilegiadas que utilizamos: **CyberArk**, **IdentityNow** y **PingOne**.
 
@@ -27,10 +27,8 @@ Plataforma avanzada para Single Sign-On (SSO) y autenticación multifactor (MFA)
 - Cada página está estructurada para que encuentres la información fácilmente, desde conceptos básicos hasta configuraciones avanzadas.
 
 ## **¿Cómo contribuir?**
-Este wiki está en constante evolución, ¡y tus aportes son bienvenidos! Consulta la [Guía para Contribuciones](#) para aprender cómo agregar o editar contenido.
+Este wiki está en constante evolución, ¡y tus aportes son bienvenidos! Consulta la [guía para contribuciones](#) para aprender cómo agregar o editar contenido.
 
----
-
-Explora, aprende y comparte. Juntos podemos garantizar implementaciones exitosas y seguras.
+_Explora, aprende y comparte._
 
 **¡Comencemos!**
