@@ -23,13 +23,13 @@ Solución robusta para la gestión del ciclo de vida de identidades y acceso a a
 Plataforma avanzada para Single Sign-On (SSO) y autenticación multifactor (MFA).
 
 ## **¿Cómo navegar?**
-- Usa el **índice** en el menú lateral para acceder a las secciones principales.
+- Usa el [índice](2.-Indice) para acceder a las secciones principales.
 - Cada página está estructurada para que encuentres la información fácilmente, desde conceptos básicos hasta configuraciones avanzadas.
 
 ## **¿Cómo contribuir?**
 Este wiki está en constante evolución, ¡y tus aportes son bienvenidos! Consulta la [guía para contribuciones](#) para aprender cómo agregar o editar contenido.
 
 
-_Explora, aprende y comparte._ Visita el [índice](2.-Indice)
+_Explora, aprende y comparte._
 
 **¡Comencemos!**
