@@ -1,5 +1,3 @@
-# **Índice**
-
 ## **Generalidades**
 - [Introducción a la Gestión de Identidades y Accesos (IAM)](Generalidades/Introduccion-a-IAM.md)
 - [Requisitos Previos](Generalidades/Requisitos-Previos.md)
