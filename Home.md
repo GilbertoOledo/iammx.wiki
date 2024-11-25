@@ -3,6 +3,9 @@
 ¡Bienvenido(a)! Este espacio está diseñado para documentar todo lo relacionado con la implementación, mejores prácticas y resolución de problemas de las herramientas de gestión de identidades, accesos y cuentas privilegiadas que utilizamos: **CyberArk**, **IdentityNow** y **PingOne**.
 
 ## **Objetivo**
+<span style="color:red">
+Text content
+</span>
 Proporcionar una guía completa y estructurada para:
 1. Facilitar la implementación de soluciones IAM.
 2. Promover las mejores prácticas en gestión de accesos y seguridad.
